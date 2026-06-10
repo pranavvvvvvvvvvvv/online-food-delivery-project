@@ -1,0 +1,5 @@
+Pizza 150
+coffee 40
+chai 5
+vadapav 10
+burger 50
